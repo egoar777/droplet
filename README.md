@@ -7,6 +7,12 @@
 <p align="center">Голосовые заметки в строке меню macOS.</p>
 <p align="center"><a href="https://github.com/egoar777/droplet/releases/latest">Скачать Droplet</a> · macOS 26+ · Apple Silicon и Intel</p>
 
+## Проморолик
+
+[![Droplet в действии](Resources/Droplet-promo.webp)](https://github.com/egoar777/droplet/releases/download/v1.7/Droplet-promo.mp4)
+
+[Скачать проморолик со звуком (MP4)](https://github.com/egoar777/droplet/releases/download/v1.7/Droplet-promo.mp4) · 29 с
+
 ## Как пользоваться
 
 1. **Начать запись.** Нажмите на микрофон в строке меню, затем на стеклянную каплю. Она растянется в капсулу с таймером и подсветкой, которая реагирует на голос.
