@@ -9,9 +9,9 @@
 
 ## Проморолик
 
-[![Droplet в действии](Resources/Droplet-promo.webp)](https://github.com/egoar777/droplet/releases/download/v1.7/Droplet-promo.mp4)
+[![Droplet в действии](Resources/Droplet-promo.webp)](https://github.com/egoar777/droplet/releases/download/v1.7.1/Droplet-promo.mp4)
 
-[Скачать проморолик со звуком (MP4)](https://github.com/egoar777/droplet/releases/download/v1.7/Droplet-promo.mp4) · 29 с
+[Скачать проморолик со звуком (MP4)](https://github.com/egoar777/droplet/releases/download/v1.7.1/Droplet-promo.mp4) · 29 с
 
 ## Как пользоваться
 
